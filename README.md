@@ -6,3 +6,4 @@ Live at https://stepmother-sequencer.com, served by GitHub Pages from this repos
 
 - Firmware, updater and manuals: [StepDaddy](https://github.com/AlexKokoschka/StepDaddy)
 - Open hardware: [StepMother](https://github.com/AlexKokoschka/StepMother)
+- Step Sister hardware: [StepSister](https://github.com/AlexKokoschka/StepSister)
